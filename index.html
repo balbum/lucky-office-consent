@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>럭키 비서실 OAuth 인증</title>
+    <link rel="stylesheet" href="/lucky-office-consent/style.css" />
+  </head>
+  <body data-page="landing">
+    <main class="page-shell">
+      <a class="brand-header" href="/lucky-office-consent/">
+        <span class="brand-mark" aria-hidden="true">럭</span>
+        <span class="brand-title">
+          <span class="brand-name">럭키 비서실</span>
+          <span class="brand-sub">OAuth 2.1 인증 포털</span>
+        </span>
+      </a>
+
+      <section id="app" class="card" aria-live="polite">
+        <div class="loading-box">
+          <div class="spinner" aria-hidden="true"></div>
+          <div>페이지를 불러오는 중입니다...</div>
+        </div>
+      </section>
+
+      <footer class="footer-note">
+        비공개 개인용 OAuth 2.1 인증 화면 · Supabase Auth
+      </footer>
+    </main>
+
+    <noscript>
+      <div class="page-shell" style="margin-top: 16px;">
+        <div class="notice notice-error">
+          OAuth 인증을 진행하려면 브라우저에서 JavaScript를 활성화해야 합니다.
+        </div>
+      </div>
+    </noscript>
+
+    <script type="module" src="/lucky-office-consent/app.js"></script>
+  </body>
+</html>

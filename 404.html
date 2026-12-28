@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>페이지를 찾을 수 없습니다 · 럭키 비서실</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        if (/^\/lucky-office-consent\/oauth\/consent\/+$/.test(path)) {
+          var target =
+            '/lucky-office-consent/oauth/consent' +
+            window.location.search +
+            window.location.hash;
+          window.location.replace(target);
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="/lucky-office-consent/style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <a class="brand-header" href="/lucky-office-consent/">
+        <span class="brand-mark" aria-hidden="true">럭</span>
+        <span class="brand-title">
+          <span class="brand-name">럭키 비서실</span>
+          <span class="brand-sub">OAuth 2.1 인증 포털</span>
+        </span>
+      </a>
+
+      <section class="card">
+        <h1 class="card-title">페이지를 찾을 수 없습니다</h1>
+        <p class="card-subtitle">
+          요청하신 주소가 올바르지 않거나 이동되었습니다. OAuth 연결을 진행 중이라면 요청 앱에서 인증을 다시 시작해 주세요.
+        </p>
+        <div class="actions-stack">
+          <a class="btn btn-primary" href="/lucky-office-consent/">메인 페이지로 이동</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
